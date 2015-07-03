@@ -18,7 +18,7 @@
 ;b2g
 %SingleAdbInterface%        = USB_Install, USB\VID_18D1&PID_9018
 %CompositeAdbInterface%     = USB_Install, USB\VID_18D1&PID_9018&MI_01
-%CompositeAdbInterface%     = USB_Install, USB\VID_18D1&PID_9018&MI_0
+%CompositeAdbInterface%     = USB_Install, USB\VID_18D1&PID_9018&MI_02
 ```
 * Disable Windows driver signature verification following the instructions described below
 http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/
