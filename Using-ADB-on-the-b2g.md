@@ -24,3 +24,5 @@
 http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/
 * Then connect the b2g device to the PC and find the b2g device in "Device Manager"
 * Select "update driver"-> "manually pick from list" -> "have disk"-> browse to the modified "android_winusb.inf" and select ADB
+
+Reference: [link](http://stackoverflow.com/questions/9709263/google-android-usb-driver-and-adb)
