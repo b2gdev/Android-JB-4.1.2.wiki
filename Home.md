@@ -5,6 +5,8 @@
 + How to rework Rev C boards to support Charger Option 2 (BQ24160): [link](https://drive.google.com/folderview?id=0B-vV81AxHSyffl9JbUd2elJaVDVPZVVsMk8xejNIdXlyVVY1bUprelpUaVRIeHBBdlliNVU&usp=sharing)
 + QA test apps: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyffmwxcHJ6ZjVnb1BNdzFzbWdrZ2JHSDdKMG5FUFo5RGNaRV9BOVYyak15aE0&usp=sharing)
 + Build release binaries: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfTWNlRHdLTHZCQ0E&usp=sharing)
++ OTA updates: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfVDVwSnZpU1BWcjg&usp=sharing)
++ MSP430 firmware releases: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfWVgwejBFR1JxWEE&usp=sharing)
 + [Using ADB on the b2g](https://github.com/b2gdev/Android-JB-4.1.2/wiki/Using-ADB-on-the-b2g)
 * [MSP430 Firmware design document](https://github.com/b2gdev/MSP430-CCS/wiki/Design-Documentation-for-Companion-Processor-Firmware)
 + [Beep code lookup](https://github.com/b2gdev/MSP430-CCS/wiki/Beep-code-lookup)
