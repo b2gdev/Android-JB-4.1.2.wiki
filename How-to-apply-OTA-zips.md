@@ -32,6 +32,7 @@ http://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-li
     * press volume down on bootup
     * on shell (adb or serial) type `"$ reboot recovery"`
     * on u-boot shell type "run recoverycmd"
+    * Via b2g-ui's maintenance mode - http://brltty.com/archive/B2G/b2g_ui.html#booting-into-recovery-mode 
 * Insert SD card
 * From the recovery menu, select apply update from SD card and follow the directions
 
