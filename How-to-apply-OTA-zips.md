@@ -1,7 +1,7 @@
 ##Option 1
 
 ###If on Ubuntu host PC
-  * Download "apply_ota_update.sh" script (https://drive.google.com/open?id=0B-vV81AxHSyfaWQ3ak80WlFVQ3c)
+  * Download "apply_ota_update.sh" script (https://drive.google.com/open?id=0B-vV81AxHSyfSnBlZFV0RmlBTjQ)
   * Add ADB rule to Udev
 ```
  # Create rules file
@@ -27,7 +27,7 @@ sudo service udev restart
 ```
   
 ###If on Windows host PC
-  * Download "apply_ota_update.bat" script (https://drive.google.com/open?id=0B-vV81AxHSyfdFFibzZ5QkJ0NmM)
+  * Download "apply_ota_update.bat" script (https://drive.google.com/open?id=0B-vV81AxHSyfM3RIYnJDMFJkV28)
   * Install adb driver for b2g following the instructions at: https://github.com/b2gdev/Android-JB-4.1.2/wiki/Using-ADB-on-the-b2g 
   * Install adb : http://forum.xda-developers.com/showthread.php?p=48915118#post48915118
     * DON'T install the included Google drivers
