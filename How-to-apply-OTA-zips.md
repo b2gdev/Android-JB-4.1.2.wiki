@@ -1,4 +1,19 @@
-##Option 1
+## Automatic over the internet updates for v4.3.2 and above
+
+Use the "b2g update" tool under "Settings->About tablet"
+
+## Manual update method 1
+* Copy the update zip to a FAT formatted SD card
+* Boot into recovery mode
+  * To boot in to recovery use one of the following methods
+    * press volume down on bootup
+    * on shell (adb or serial) type `"$ reboot recovery"`
+    * on u-boot shell type "run recoverycmd"
+    * Via b2g-ui's maintenance mode - http://brltty.com/archive/B2G/b2g_ui.html#booting-into-recovery-mode 
+* Insert SD card
+* From the recovery menu, select apply update from SD card and follow the directions
+
+## Manual update method 2
 
 ###If on Ubuntu host PC
   * Download "apply_ota_update.sh" script (https://drive.google.com/open?id=0B-vV81AxHSyfSnBlZFV0RmlBTjQ)
@@ -37,17 +52,6 @@ http://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-li
 ```
   e.g. apply_ota_update.bat update_v4.2.2.zip
 ```
-
-##Option 2
-* Copy the update zip to a FAT formatted SD card
-* Boot into recovery mode
-  * To boot in to recovery use one of the following methods
-    * press volume down on bootup
-    * on shell (adb or serial) type `"$ reboot recovery"`
-    * on u-boot shell type "run recoverycmd"
-    * Via b2g-ui's maintenance mode - http://brltty.com/archive/B2G/b2g_ui.html#booting-into-recovery-mode 
-* Insert SD card
-* From the recovery menu, select apply update from SD card and follow the directions
 
 ####Note: 
 * The debug output of the last OTA update process can be found in the /cache/recovery folder after exiting from recovery
