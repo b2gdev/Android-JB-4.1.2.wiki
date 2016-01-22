@@ -2,6 +2,21 @@
 
 ###If on Ubuntu host PC
   * Download "apply_ota_update.sh" script (https://drive.google.com/open?id=0B-vV81AxHSyfaWQ3ak80WlFVQ3c)
+  * Add ADB rule to Udev
+     * Create rules file
+```
+ touch /etc/udev/rules.d/51-android.rules
+ chmod a+wr /etc/udev/rules.d/51-android.rules
+```
+     * Add the following text to the created file
+```
+SUBSYSTEM=="usb", SYSFS{idVendor}=="18d1", MODE="0666"
+SUBSYSTEM=="usb", SYSFS{idVendor}=="0451", MODE="0666"
+```
+     * Restart Udev
+```
+ sudo service udev restart
+```
   * Install the following packages
 ```
   sudo apt-get install android-tools-adb
