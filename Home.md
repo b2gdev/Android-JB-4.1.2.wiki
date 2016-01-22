@@ -13,3 +13,4 @@
 + [Using ADB on the b2g](https://github.com/b2gdev/Android-JB-4.1.2/wiki/Using-ADB-on-the-b2g)
 * [MSP430 Firmware design document](https://github.com/b2gdev/MSP430-CCS/wiki/Design-Documentation-for-Companion-Processor-Firmware)
 + [Beep code lookup](https://github.com/b2gdev/MSP430-CCS/wiki/Beep-code-lookup)
++ [How to set the device serial number](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-set-serial-number)
