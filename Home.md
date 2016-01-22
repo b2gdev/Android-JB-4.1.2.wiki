@@ -9,8 +9,10 @@
 + Old releases:
   + Build binaries: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfTWNlRHdLTHZCQ0E&usp=sharing)
   + OTA updates: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfVDVwSnZpU1BWcjg&usp=sharing)
-+ MSP430 firmware releases: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfWVgwejBFR1JxWEE&usp=sharing)
++ MSP430 firmware releases: [link(]https://github.com/b2gdev/MSP430-CCS/releases)
++ Old MSP430 firmware releases: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfWVgwejBFR1JxWEE&usp=sharing)
 + [Using ADB on the b2g](https://github.com/b2gdev/Android-JB-4.1.2/wiki/Using-ADB-on-the-b2g)
 * [MSP430 Firmware design document](https://github.com/b2gdev/MSP430-CCS/wiki/Design-Documentation-for-Companion-Processor-Firmware)
 + [Beep code lookup](https://github.com/b2gdev/MSP430-CCS/wiki/Beep-code-lookup)
 + [How to set the device serial number](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-set-serial-number)
++ [How to flash/setup a new device](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-flash-a-new-device)
