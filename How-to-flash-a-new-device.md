@@ -6,12 +6,17 @@
 * Insert SD card and boot device
 * Interrupt the boot process at the u-boot prompt via the serial console
 * Run the following commands
+  * Pay attention to any errors that might print
+  * Fix the cause of the errors and repeat this step till no errors are shown
 ```
 nand erase
 mmc init
 run cpall
 ```
-  * Pay attention to any errors that might print
-  * Fix the cause of the errors and repeat this step till no errors are shown
 * Reset and reboot the device, with the SD card still inserted
-* Boot
+* Boot in to the special syscheck recovery environment
+* Run `format_emmc` from the console
+* Run `setup_3g_audio`
+* Set device serial number [link](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-set-serial-number)
+* Optionally: run `syscheck` to make sure that all the hardware are functioning
+* Reset device
