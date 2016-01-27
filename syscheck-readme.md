@@ -1,18 +1,18 @@
 ### Change log
-v1.3
+**v1.3**
 * Added MSP430, camera & Flasher tests
 * Supports Filesystem release v4.3.3 and newer
 
-V1.2
+**V1.2**
 * Fixed issues with USB hub test
 
-V1.1
+**V1.1**
 * Added NAND integrity tests
 
-v1.0
+**v1.0**
 * Initial release
 
-### Deployment instructions:
+### Deployment instructions
 * Unzip “syscheck v1.3.zip” archive
 * Use the included mkmmc-android.sh to flash the contents of the archive to a SD card. (Check the README for the command to run )
 * Insert the SD card to a b2g RevC device and boot the device
