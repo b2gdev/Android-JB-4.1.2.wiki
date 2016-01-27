@@ -17,6 +17,6 @@ run cpall
 * Boot in to the special syscheck recovery environment
 * Run `format_emmc` from the console
 * Run `setup_3g_audio`
-* Set device serial number [link](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-set-serial-number)
+* Set device serial number with the command `fw_setenv serial [number]` e.g `fw_setenv serial 12345`
 * Optionally: run `syscheck` to make sure that all the hardware are functioning
 * Reset device
