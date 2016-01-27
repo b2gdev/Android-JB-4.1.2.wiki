@@ -3,6 +3,7 @@
 ### Rework and testing tools
 + RevC PCB testing documents & tools: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyffkRZN1NBcTJCWmxHOEktMTVHNGt5aXJrV1JNaUIxR1JMQl92bVhhQnZYMkU&usp=sharing)
   + Syscheck: [link](https://drive.google.com/drive/folders/0B-vV81AxHSyffkRkRnBSc19PamVMSjNHLUdlQ3pJY1dfaXlLaG1lMDhNTWhVMlA2S0MtZms)
+  + Syscheck readme: [link]()
 + How to rework Rev C boards to support Charger Option 2 (BQ24160): [link](https://drive.google.com/folderview?id=0B-vV81AxHSyffl9JbUd2elJaVDVPZVVsMk8xejNIdXlyVVY1bUprelpUaVRIeHBBdlliNVU&usp=sharing)
 + QA test apps: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyffmwxcHJ6ZjVnb1BNdzFzbWdrZ2JHSDdKMG5FUFo5RGNaRV9BOVYyak15aE0&usp=sharing)
 
