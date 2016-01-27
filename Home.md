@@ -24,5 +24,5 @@
 
 ### Syscheck
 + Releases: [link](https://drive.google.com/drive/folders/0B-vV81AxHSyffkRkRnBSc19PamVMSjNHLUdlQ3pJY1dfaXlLaG1lMDhNTWhVMlA2S0MtZms)
-+ Readme: [link](https://github.com/b2gdev/Android-JB-4.1.2/wiki/syscheck-readme)
++ [Readme](https://github.com/b2gdev/Android-JB-4.1.2/wiki/syscheck-readme)
 + [How to build syscheck](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-build-syscheck)
