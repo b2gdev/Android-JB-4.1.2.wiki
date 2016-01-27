@@ -15,6 +15,7 @@
 ### Android filesystem
 + [Release binaries and OTA files](https://github.com/b2gdev/Android-JB-4.1.2/releases)
 + [How to apply OTA zip files](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-apply-OTA-zips)
++ [Camera subsystem overview](https://github.com/b2gdev/Android-JB-4.1.2/wiki/Camera-subsystem-overview)
 + Old releases:
   + Build binaries: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfTWNlRHdLTHZCQ0E&usp=sharing)
   + OTA updates: [link](https://drive.google.com/folderview?id=0B-vV81AxHSyfVDVwSnZpU1BWcjg&usp=sharing)
