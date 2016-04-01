@@ -17,6 +17,6 @@ run cpall
 * Boot in to the special syscheck recovery environment
 * Run `format_emmc` from the console
 * Run `setup_3g_audio`
-* Set device serial number with the command `fw_setenv serial [number]` e.g `fw_setenv serial 12345`
+* Set the 10 character device serial number with the command `fw_setenv serial [number]` e.g `fw_setenv serial 1234567890`
 * Optionally: run `syscheck` to make sure that all the hardware are visible to the operating system
 * Reset device
