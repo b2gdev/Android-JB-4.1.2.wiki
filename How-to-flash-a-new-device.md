@@ -1,6 +1,6 @@
 
 * Flash the MSP430 with the latest firmware
-* Setup syscheck v1.3 SD card: [link](https://drive.google.com/open?id=0B-vV81AxHSyfQ1RkMFpYTTJvM3c)
+* Setup syscheck v1.5 SD card: [link](https://drive.google.com/open?id=0B-vV81AxHSyfQ1RkMFpYTTJvM3c)
 * Copy the NandFS files of the Android filesystem into the SD card's 3rd partition ("data")
 * Connect a serial console of the b2g to a PC
 * Insert SD card and boot device
