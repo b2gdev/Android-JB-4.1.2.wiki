@@ -1,4 +1,9 @@
 ### Change log
+
+**v1.5**
+* Better partition tests
+* Supports Filesystem release v4.3.5 and newer
+
 **v1.3**
 * Added MSP430, camera & Flasher tests
 * Supports Filesystem release v4.3.3 and newer
@@ -13,7 +18,7 @@
 * Initial release
 
 ### Deployment instructions
-* Unzip “syscheck v1.3.zip” archive
+* Unzip “syscheck v1.5.zip” archive
 * Use the included mkmmc-android.sh to flash the contents of the archive to a SD card. (Check the README for the command to run )
 * Insert the SD card to a b2g RevC device and boot the device
 * A special boot environment will get loaded from the SD card no matter what is on the NAND
