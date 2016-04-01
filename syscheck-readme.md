@@ -18,7 +18,7 @@
 * Initial release
 
 ### Deployment instructions
-* Unzip “syscheck v1.5.zip” archive
+* Unzip “syscheck v1.5.zip” archive [link](https://drive.google.com/drive/folders/0B-vV81AxHSyffkRkRnBSc19PamVMSjNHLUdlQ3pJY1dfaXlLaG1lMDhNTWhVMlA2S0MtZms)
 * Use the included mkmmc-android.sh to flash the contents of the archive to a SD card. (Check the README for the command to run )
 * Insert the SD card to a b2g RevC device and boot the device
 * A special boot environment will get loaded from the SD card no matter what is on the NAND
