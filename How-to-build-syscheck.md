@@ -14,7 +14,11 @@ make -C kernel/ ARCH=arm CROSS_COMPILE=arm-eabi- uImage -j8
 ```
 cp x-loader/MLO image_folder/Boot_Images/
 cp u-boot/u-boot.bin image_folder/Boot_Images/
-cp kernel/arch/arm/boot/uImage image_folder/NandFS/norm_uImage
+cp kernel/arch/arm/boot/uImage image_folder/Boot_Images/
+```
+* Create Filesystem folder inside the image_folder (If not available)
+```
+mkdir image_folder/Filesystem
 ```
 * Create SD card filesystem
 ```
