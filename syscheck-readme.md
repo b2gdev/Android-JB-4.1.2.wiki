@@ -1,5 +1,9 @@
 ### Change log
 
+**v1.6**
+* Device serial number is printed at the beginning of syscheck
+* Updated destructive and non-destructive NAND tests
+
 **v1.5**
 * Better partition tests
 * Supports Filesystem release v4.3.5 and newer
@@ -18,8 +22,13 @@
 * Initial release
 
 ### Deployment instructions
-* Unzip “syscheck v1.5.zip” archive [link](https://drive.google.com/drive/folders/0B-vV81AxHSyffkRkRnBSc19PamVMSjNHLUdlQ3pJY1dfaXlLaG1lMDhNTWhVMlA2S0MtZms)
-* Use the included mkmmc-android.sh to flash the contents of the archive to a SD card. (Check the README for the command to run )
+* Unzip “syscheck-v1.6.zip” archive [link](https://github.com/b2gdev/Android-JB-4.1.2/releases/tag/syscheck-v1.6)
+* Use the included mkmmc-android.sh to flash the contents of the archive to a SD card.
+    * Replace "/dev/sdx" to point to your sdcard
+    * Run the command
+````
+./mkmmc-android.sh /dev/sdx syscheck
+````
 * Insert the SD card to a b2g RevC device and boot the device
 * A special boot environment will get loaded from the SD card no matter what is on the NAND
 * You will observe the normal boot sequence of beeps and Braille display refreshes, but with no video output
@@ -28,5 +37,5 @@
 
 ### Available tests
 * On the shell type “syscheck” to run the diagnosis tool.
-* On the shell type “non_destructive_nandtest” to run a non-destructive NAND read only test. This test is light weight and can be used to check for major errors in the NAND. Note that the x-loader must NOT be flashed to the NAND for this test to correctly execute.
+* On the shell type “non_destructive_nandtest” to run a non-destructive NAND read only test. This test is light weight and can be used to check for major errors in the NAND.
 * On the shell type “destructive_nandtest” to run a destructive yet thorough NAND read & write test. This test will take several minutes to execute and and can be used to evaluate the integrity of the data retention capability of the NAND chip. Note that this will overwrite all data on the NAND.
