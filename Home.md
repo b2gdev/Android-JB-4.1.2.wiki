@@ -23,6 +23,7 @@
 + [How to flash/setup a new device](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-flash-a-new-device)
 
 ### Syscheck
-+ Releases: [link](https://drive.google.com/drive/folders/0B-vV81AxHSyffkRkRnBSc19PamVMSjNHLUdlQ3pJY1dfaXlLaG1lMDhNTWhVMlA2S0MtZms)
++ Latest Release: [link](https://github.com/b2gdev/Android-JB-4.1.2/releases/tag/syscheck-v1.6)
++ All Releases: [link](https://drive.google.com/drive/folders/0B-vV81AxHSyffkRkRnBSc19PamVMSjNHLUdlQ3pJY1dfaXlLaG1lMDhNTWhVMlA2S0MtZms)
 + [Readme](https://github.com/b2gdev/Android-JB-4.1.2/wiki/syscheck-readme)
 + [How to build syscheck from source](https://github.com/b2gdev/Android-JB-4.1.2/wiki/How-to-build-syscheck)
