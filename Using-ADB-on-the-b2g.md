@@ -27,7 +27,7 @@ sudo service udev restart
 #### Driver installation 
 
 * Download the latest Google ADB drivers http://developer.android.com/sdk/win-usb.html 
-* Edit (or create and then edit if it doesn't already exist) file in "%USERPROFILE%\.android\adb_usb.ini"
+* Edit (or create and then edit if it doesn't already exist) file in `%USERPROFILE%\.android\adb_usb.ini`
 * Add the following line to the end of the file
 ```
 0x18D1
