@@ -33,7 +33,7 @@ sudo service udev restart
 0x18D1
 ```
 * Open the android_winusb.inf file contained in the driver package
-* Add the following lines under "Google.NTx86" or "Google.NTamd64" (depending on your host PC) to match the b2g's USB product ids
+* Add the following lines under `[Google.NTx86]` or `[Google.NTamd64]` (depending on your host PC) to match the b2g's USB product ids
 ```
 ;b2g
 %SingleAdbInterface%        = USB_Install, USB\VID_18D1&PID_9018
