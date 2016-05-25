@@ -1,5 +1,13 @@
 ### Change log
 
+**v1.7**
+* Added support to apply both user and eng OTAs
+* Added tty1sh and enabled console display on video output
+* Enabled PCM OSS driver
+* brltty updates
+* Added otaApply script
+* Added support to mount sdcard's 3rd partition to /storage/sdcard3/ 
+
 **v1.6**
 * Device serial number is printed at the beginning of syscheck
 * Updated destructive and non-destructive NAND tests
@@ -22,7 +30,7 @@
 * Initial release
 
 ### Deployment instructions
-* Unzip “syscheck-v1.6.zip” archive [link](https://github.com/b2gdev/Android-JB-4.1.2/releases/tag/syscheck-v1.6)
+* Unzip “syscheck-v1.7.zip” archive [link](https://github.com/b2gdev/Android-JB-4.1.2/releases/tag/syscheck-v1.6)
 * Use the included mkmmc-android.sh to flash the contents of the archive to a SD card.
     * Replace "/dev/sdx" to point to your sdcard
     * Run the command
